@@ -1,0 +1,6 @@
+{
+  "name": "图片去水印工具 - AI Watermark Remover",
+  "description": "智能图片与GIF动图去水印工具，支持多帧时间轴定位、任意帧水印涂抹、邻近背景自然融合修复与无损GIF导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
